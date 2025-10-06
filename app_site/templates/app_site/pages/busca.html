@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Anime Store - Catálogo de Produtos</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth; /* Ativa rolagem suave */
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://img.freepik.com/vetores-premium/fundo-comico-radial-laranja-com-pontos-linhas-de-velocidade-papel-de-parede-com-textura-de-meio-tom-de-arte-pop-anime_497399-2857.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            color: white;
+        }
+
+        header {
+            background-color: #ff4757;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        .banner {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .banner h2 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .catalogo {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 40px 20px;
+            gap: 30px;
+        }
+
+        .produto {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            width: 250px;
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.2s;
+            color: #333;
+        }
+
+        .produto:hover {
+            transform: scale(1.05);
+        }
+
+        .produto img {
+            width: 100%;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+
+        .produto h3 {
+            margin-bottom: 10px;
+        }
+
+        .preco {
+            font-weight: bold;
+            color: #27ae60;
+            font-size: 1.2em;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        /* Seções adicionais */
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="inicio">
+        <h1>Anime Store</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="/">Início</a></li>
+                <li><a href="/catalogo">Catálogo de Animes</a></li>
+                <li><a href="/busca">Busca</a></li>
+            </ul>
+        </nav>
+    </header>
+ 
+
+    <section class="banner">
+        <h2>Bem-vindo ao paraíso otaku!</h2>
+        <p>Explore produtos incríveis dos seus animes favoritos.</p>
+    </section>
+
+    <!-- Catálogo de Produtos -->
+    <main class="catalogo" id="produtos">
+        <div class="produto">
+            <img src="https://cdn.awsli.com.br/300x300/1225/1225697/produto/92189279/0631b8fc3b.jpg" alt="mouse pad">
+            <h3>mouse pad</h3>
+            <p class="preco">R$ 59,90</p>
+        </div>
+
+        <div class="produto">
+            <img src="https://cf.shopee.com.br/file/fce575c3c649eabfe48fcc277f3adb16" alt="Bonecos colecionaveis">
+            <h3>Bonecos colecionaveis</h3>
+            <p class="preco">R$ 120,00</p>
+        </div>
+
+        <div class="produto">
+            <img src="https://down-br.img.susercontent.com/file/67a32ef8f66c574489005e96c4841fee" alt="Cosplay">
+            <h3>Cosplay</h3>
+            <p class="preco">R$ 150,00</p>
+        </div>
+    </main>
+
+    <!-- Seção Sobre -->
+    <section id="sobre">
+        <h2>Sobre a Loja</h2>
+        <p>A Anime Store foi criada por fãs de anime para fãs de anime! Oferecemos os melhores produtos otakus com qualidade e carinho.</p>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Entre em contato pelo e-mail: <strong>contato@animestore.com</strong></p>
+        <p>Ou siga nossas redes sociais: <strong>@anime.store</strong></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Anime Store. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundo dos Animes</title>
+  <link rel="stylesheet" href="{% static 'app_site/css/style.css' %}">
+</head>
+<body>
+  <header>
+    <nav class="nav-bar">
+      <ul>
+        <li><a href="/">Início</a></li>
+        <li><a href="/catalogo">Catálogo de Animes</a></li>
+        <li><a href="/busca">Busca</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="titulo-principal"> Mundo dos Animes </h1>
+    <p class="descricao">Bem-vindo ao seu universo otaku! 🚀</p>
+
+    <section class="intro">
+      <h2>Explore</h2>
+      <p>Aqui você encontra personagens, histórias e produtos inspirados nos maiores animes de todos os tempos!</p>
+      <p><strong>Naruto</strong>, <strong>One Piece</strong>, <strong>Dragon Ball</strong> e muito mais!</p>
+    </section>
+
+    <section class="highlight">
+      <h2>Destaque da Semana tudo de ...</h2>
+      <img src="https://wallpaperaccess.com/full/4231196.jpg" 
+           alt="Anime destaque" width="500" class="anime-destaque">
+      <p>Reviva as melhores batalhas e momentos emocionantes do mundo dos animes.</p>
+    </section>
+  </main>
+</body>
+</html>
